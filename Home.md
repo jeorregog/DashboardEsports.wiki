@@ -9,6 +9,7 @@ DashboardEsports es un panel web para administrar jugadores, equipos y partidas 
 - Jeronimo Rodriguez Restrepo
 
 ## Documentación
-- [[Entregable]]
-- [[Guía de estilo de programación]]
-- [[Reglas de programación]]
+- [[Entregable 1]]()
+- [[Entregable 2]]()
+- [[Guía de estilo de programación]]()
+- [[Reglas de programación]]()
