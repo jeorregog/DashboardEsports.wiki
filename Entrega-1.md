@@ -1,0 +1,16 @@
+## 1. Logo equipo
+<img width="500" height="500" alt="ChatGPT Image 5 sept 2026, 19_10_14" src="https://github.com/user-attachments/assets/fe1a6919-b189-4ffa-bffe-a0ebfe48b1f7" />
+
+## 2. Modelo verbal definitivo
+Proyecto: ProyectoEsports es una aplicación web SPA orientada a la gestión y consulta de información de un entorno competitivo de deportes electrónicos. El sistema centraliza información de equipos, jugadores y partidas, permitiendo consultar estadísticas, rankings y resultados desde una única interfaz.
+
+Alcance: La aplicación permite a los usuarios autenticarse y consultar información de equipos, jugadores, partidas y rankings. Incluye filtros para facilitar la consulta de información, gráficos estadísticos para visualizar el rendimiento y funcionalidades administrativas para crear, modificar y eliminar usuarios y jugadores. Para esta primera versión, la información se almacena localmente en el navegador mediante LocalStorage y se cargan datos ficticios iniciales para facilitar la navegación y demostración del sistema.
+
+Actores involucrados: El sistema contempla dos tipos de usuario: usuario autenticado y administrador. El usuario autenticado puede consultar la información disponible en el sistema, mientras que el administrador cuenta adicionalmente con acceso a las funcionalidades de gestión de usuarios y jugadores.
+
+Beneficio: La propuesta centraliza la información relevante del entorno competitivo en una sola aplicación, facilitando la consulta de estadísticas, el seguimiento del rendimiento de jugadores y equipos y la visualización de resultados de manera organizada.
+## 3. Diagrama de clases
+<img width="702" height="816" alt="image" src="https://github.com/user-attachments/assets/0d723676-f0a5-463e-ac79-a085d6688c8b" />
+
+
+## 4. Diagrama de arquitectura
