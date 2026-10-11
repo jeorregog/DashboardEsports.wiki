@@ -1,8 +1,7 @@
 # Dashboard E-Sports
 
 ## Descripción
-Breve explicación de qué es el dashboard y cuál es su propósito.
-
+DashboardEsports es un panel web para administrar jugadores, equipos y partidas de un ecosistema de esports. Centraliza la gestión y consulta de estos datos, con roles de usuario y administrador para controlar el acceso.
 ## Integrantes
 - Juan Esteban Orrego
 - Helen Sanabria Guevara
