@@ -9,7 +9,8 @@ El Back-end (Nest.js) usa **oxlint** como linter. El linter cubre formato y erro
 | Imports | Agrupados en `// external imports` y `// internal imports`, ordenados alfabéticamente por el primer identificador importado (el nombre después de `import`, no la ruta). |
 | Comentarios | Solo donde el lector no entendería el código por sí solo. No comentar lo obvio. |
 | Nombres | Clases en PascalCase; variables y funciones en camelCase. |
-| Servicios | Métodos sin repetir el nombre de la entidad (`findAll`, `findOne`, `create`, `update`, `remove`). |
+| Servicios | Métodos sin repetir el nombre de la entidad (p. ej. `findAll`/`getAll`, `create`, `update`, `remove`/`delete`). |
+| DTOs | Un archivo por operación: `create-<entidad>.dto.ts` y `update-<entidad>.dto.ts` (no se consolidan en el back-end). |
 | Módulos (ESM) | Los imports relativos terminan en `.js` (p. ej. `./player.entity.js`). |
 | Variables de entorno | Secretos y configuración (JWT, puerto, CORS) se leen de `.env`, nunca hardcodeados. |
 
