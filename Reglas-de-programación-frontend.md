@@ -1,3 +1,4 @@
+# Reglas de programación (Front-end)
 
 Reglas esenciales del proyecto Vue.js, divididas por categorías.
 
@@ -13,11 +14,12 @@ Reglas esenciales del proyecto Vue.js, divididas por categorías.
 
 ## Servicios y datos
 - Toda llamada HTTP vive en un service; las vistas no usan axios directamente.
+- Los servicios usan el cliente compartido `ApiClient` (que inyecta el token y maneja el 401), nunca `axios` directo.
 - Métodos del service sin repetir el nombre de la entidad: `getAll`, `getById`, `create`, `update`, `delete`.
 - Los datos se obtienen del Back-end, no de seeders ni del store (salvo el estado de sesión).
 
 ## Tipos
-- Las interfaces de dominio van en `interfaces/`; los DTOs en `dtos/`.
+- Las interfaces de dominio van en `interfaces/`; los DTOs en `dtos/` (consolidados por módulo, p. ej. `PlayerDTOS.ts`).
 - Toda función define el tipo de sus parámetros y de su retorno.
 
 ## Configuración y calidad
