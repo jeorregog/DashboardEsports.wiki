@@ -6,6 +6,12 @@
 # Diagrama Simplificado
 <img width="1092" height="684" alt="image" src="https://github.com/user-attachments/assets/3b95013f-a5bd-4201-a358-46e40ae09332" />
 
+# Diagrama frontend
+<img width="1209" height="744" alt="image" src="https://github.com/user-attachments/assets/9f404bb3-8b18-4d1e-bdd0-77d4039e3f31" />
+
+# Diagrma backend
+<img width="966" height="621" alt="image" src="https://github.com/user-attachments/assets/3b5f6b9e-21cb-4dda-8b13-409e848a0a22" />
+
 
 # Guías
 
