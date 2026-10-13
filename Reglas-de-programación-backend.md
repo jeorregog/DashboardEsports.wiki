@@ -1,3 +1,4 @@
+# Reglas de programación (Back-end)
 
 Reglas esenciales del proyecto Nest.js, divididas por categorías.
 
@@ -12,12 +13,12 @@ Reglas esenciales del proyecto Nest.js, divididas por categorías.
 - La contraseña se guarda siempre hasheada, nunca en texto plano.
 
 ## DTOs
-- Un DTO por operación: `create-*.dto.ts` y `update-*.dto.ts`.
+- Un archivo por operación: `create-*.dto.ts` y `update-*.dto.ts` (no se consolidan en el back-end).
 - El DTO de update tiene todos los campos opcionales.
 - Las rutas reciben datos solo a través de DTOs, no de la entidad directa.
 
 ## Servicios y controladores
-- Métodos estándar del service: `findAll`, `findOne`, `create`, `update`, `remove`.
+- El service expone los métodos del CRUD sin repetir el nombre de la entidad (listar, obtener por id, crear, actualizar, eliminar).
 - Lanzar `NotFoundException` cuando un recurso no existe.
 - Un `@Controller('<recurso>')` por entidad, en plural, con rutas REST (`GET /`, `GET /:id`, `POST /`, `PATCH /:id`, `DELETE /:id`).
 - El controller usa el service; nunca accede al repositorio directamente.
