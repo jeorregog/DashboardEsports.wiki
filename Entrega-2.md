@@ -1,7 +1,7 @@
 # Diagrama de clases
 <img width="687" height="809" alt="image" src="https://github.com/user-attachments/assets/61820927-94a8-4dc7-9559-5a8371cc31ec" />
 
-# Diagrama de arquitectura
+# Diagramas de arquitectura
 
 # Guías
 
