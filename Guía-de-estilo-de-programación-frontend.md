@@ -12,7 +12,8 @@ El Front-end (Vue.js) usa **oxlint + ESLint** como linters y **Prettier** para f
 | Utilidades (`utils`) | Cada utilidad es una clase PascalCase con métodos estáticos; el archivo se llama igual que la clase. |
 | Vistas (SFC) | `<script setup>` antes del `<template>`. Orden interno: imports → tipos → estado → computed → métodos → watch → lifecycle, con separadores `// --- Section ---`. |
 | Templates | Sin lógica de formato en el template; moverla a un `computed` o util. |
-| Servicios | Métodos sin repetir el nombre de la entidad (`getAll`, `getById`, `create`, `update`, `delete`). Toda llamada HTTP vive en el service. |
+| DTOs | Se consolidan por módulo en un solo archivo (p. ej. `PlayerDTOS.ts` con `CreatePlayerDTO` y `UpdatePlayerDTO`). |
+| Servicios | Métodos sin repetir el nombre de la entidad (`getAll`, `getById`, `create`, `update`, `delete`). Toda llamada HTTP pasa por el cliente compartido `ApiClient`, nunca por `axios` directo. |
 
 ## Comandos (`/frontend`)
 
